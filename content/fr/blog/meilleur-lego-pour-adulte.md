@@ -2,7 +2,7 @@
 title: "Meilleur LEGO pour adulte : bien choisir son set"
 description: "Meilleur LEGO pour adulte : label 18+, gammes, difficulté et exposition. Les critères pour choisir un set adapté à tes goûts et à ta place."
 date: 2026-10-16
-lastmod: 2026-11-17
+lastmod: 2026-11-30
 categories: ["LEGO"]
 tags: ["lego", "lego adulte", "icons", "technic", "botanicals"]
 draft: false
@@ -75,7 +75,7 @@ C'est une recherche très fréquente, mais LEGO ne classe pas les sets 18+ par g
 
 ## Les LEGO les plus difficiles
 
-Un set difficile n'est pas forcément un set immense. Les plus complexes sont souvent les Technic, avec leurs mécanismes, et certains grands vaisseaux Star Wars. Le nombre de pièces reste le meilleur repère : plus il est élevé, plus le montage est long et exigeant. Si c'est ton premier grand set, mieux vaut choisir un thème que tu aimes plutôt qu'un record de pièces.
+Un set difficile n'est pas forcément un set immense. Les plus complexes sont souvent les Technic, avec leurs mécanismes, et certains grands vaisseaux Star Wars. Le nombre de pièces reste le meilleur repère : plus il est élevé, plus le montage est long et exigeant. Si c'est ton premier grand set, mieux vaut choisir un thème que tu aimes plutôt qu'un record de pièces{{< lien-si-publie slug="lego-adulte-difficile" avant=". Notre sélection " ancre="LEGO adulte difficile" apres=" compare les plus gros sets en vente et les Technic les plus mécaniques" >}}.
 
 ## Quel budget prévoir ?
 
