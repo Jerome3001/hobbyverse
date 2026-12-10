@@ -2,7 +2,7 @@
 title: "Meilleur LEGO pour adulte : bien choisir son set"
 description: "Meilleur LEGO pour adulte : label 18+, gammes, difficulté et exposition. Les critères pour choisir un set adapté à tes goûts et à ta place."
 date: 2026-10-16
-lastmod: 2026-11-30
+lastmod: 2026-12-10
 categories: ["LEGO"]
 tags: ["lego", "lego adulte", "icons", "technic", "botanicals"]
 draft: false
@@ -65,7 +65,7 @@ Ce sont les gammes que l'on retrouve le plus souvent au rayon 18+. L'offre évol
 ## Quel LEGO adulte pour quel profil ?
 
 - **Tu veux décorer :** Icons, Botanicals, Art ou Architecture. Ce sont des gammes pensées pour être exposées{{< lien-si-publie slug="lego-fleurs-botanicals" avant=", et notre guide des " ancre="LEGO fleurs" apres=" détaille la gamme Botanicals" >}}.
-- **Tu aimes la mécanique :** Technic, avec ses mécanismes, ses engrenages et ses structures internes, qui demandent de l'organisation et de la patience.
+- **Tu aimes la mécanique :** Technic, avec ses mécanismes, ses engrenages et ses structures internes, qui demandent de l'organisation et de la patience{{< lien-si-publie slug="lego-technic-adulte" avant=". Notre sélection " ancre="LEGO Technic adulte" apres=" classe les sets 18+ par famille et par budget" >}}.
 - **Tu es fan d'un univers :** les licences comme Star Wars ou Harry Potter, qui proposent de grands sets très reconnaissables.
 - **Tu aimes les monuments :** Architecture.
 

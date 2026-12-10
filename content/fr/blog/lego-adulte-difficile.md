@@ -2,7 +2,7 @@
 title: "LEGO adulte difficile : les sets les plus exigeants à construire"
 description: "LEGO adulte difficile : les plus gros sets en vente et les Technic les plus mécaniques, avec pièces, prix, taille et ce qui rend chaque montage exigeant."
 date: 2026-11-30
-lastmod: 2026-11-30
+lastmod: 2026-12-10
 categories: ["LEGO"]
 tags: ["lego", "lego adulte", "technic", "icons", "architecture"]
 draft: false
@@ -84,7 +84,7 @@ Le set Ideas Godzilla (5 363 pièces) était disponible sur la boutique officiel
 
 ## Les Technic les plus mécaniques : le défi de la précision
 
-Ici, le nombre de pièces compte moins que la mécanique. Ces modèles reproduisent des moteurs, des boîtes de vitesses et des suspensions qui fonctionnent une fois montés. C'est la catégorie la plus exigeante en concentration.
+Ici, le nombre de pièces compte moins que la mécanique. Ces modèles reproduisent des moteurs, des boîtes de vitesses et des suspensions qui fonctionnent une fois montés. C'est la catégorie la plus exigeante en concentration{{< lien-si-publie slug="lego-technic-adulte" avant=". Pour toute la gamme, F1 et voitures plus abordables comprises, consulte notre sélection " ancre="LEGO Technic adulte" apres="" >}}.
 
 | Set | Référence | Prix conseillé | Pièces | Taille une fois monté |
 |---|---|---|---|---|
