@@ -2,7 +2,7 @@
 title: "Gunpla débutant : quel grade choisir ?"
 description: "Gunpla débutant : EG, HG, RG ou MG ? Compare les grades, les échelles et le temps de montage pour choisir ton premier kit."
 date: 2026-10-16
-lastmod: 2026-10-16
+lastmod: 2026-12-17
 categories: ["Gunpla"]
 tags: ["gunpla", "grades", "débuter", "maquette gundam"]
 draft: false
@@ -70,7 +70,7 @@ Si tu hésites, pars sur le modèle que tu aimes le plus : c'est ce qui te donne
 
 ## Les grades à garder pour plus tard
 
-Le RG, le MG et le PG ont un point commun : ils demandent plus de temps, plus de patience et plus de matériel. Le RG est technique et demande un peu d'expérience. Le MG au 1/100 est plus grand et plus long, avec une structure interne complète. Le PG au 1/60 est réservé aux passionnés et demande une vitrine dédiée vu sa taille. Ils prennent tout leur sens après un ou deux kits terminés.
+Le RG, le MG et le PG ont un point commun : ils demandent plus de temps, plus de patience et plus de matériel. Le RG est technique et demande un peu d'expérience. Le MG au 1/100 est plus grand et plus long, avec une structure interne complète. Le PG au 1/60 est réservé aux passionnés et demande une vitrine dédiée vu sa taille. Ils prennent tout leur sens après un ou deux kits terminés.{{< lien-si-publie slug="gunpla-mg-master-grade" avant=" Le jour où tu passes le cap, notre guide pour " ancre="choisir son premier Gunpla MG" apres=" t'aide à trouver le bon Master Grade." >}}
 
 ## Quelle échelle choisir ?
 
